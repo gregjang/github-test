@@ -122,3 +122,5 @@ taught at Reichman University. Eden creates practical, production-ready courses 
 </ul>
 
 </details>
+
+CLAUDE연동 github
